@@ -1,0 +1,26 @@
+[
+  {
+    "name": "reject missing product idea",
+    "method": "POST",
+    "path": "/api/ai/product",
+    "body": {
+      "idea": "   ",
+      "audience": "Creators",
+      "format": "Digital workbook",
+      "tone": "Clear and encouraging"
+    },
+    "expectedStatus": 400
+  },
+  {
+    "name": "generate structured product draft",
+    "method": "POST",
+    "path": "/api/ai/product",
+    "body": {
+      "idea": "A beginner-friendly launch planner for creators",
+      "audience": "New creators",
+      "format": "Digital workbook",
+      "tone": "Clear and encouraging"
+    },
+    "expectedStatus": 200
+  }
+]
